@@ -1,4 +1,4 @@
-### This repository contains reproducing DiT class-conditioned image generation experiments from TaylorSeer paper
+## This repository contains reproducing DiT class-conditioned image generation experiments from TaylorSeer paper
 
 ### Links
 - [taylorseer paper](https://arxiv.org/pdf/2503.06923)
@@ -11,7 +11,7 @@
 1. **Lets first sample images**
 
     ```bash
-    cd taylorseer-dit-experiments
+    cd TaylorSeer-DiT-Experiments
     python3 -m venv sampling_venv
     source sampling_venv/bin/activate
     pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126 -y
