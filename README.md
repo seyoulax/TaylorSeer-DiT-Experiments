@@ -6,7 +6,7 @@
 - [guided-diffusion](https://github.com/openai/guided-diffusion/tree/main/evaluations)(used for evaluation)
 
 ### Setup
-(prerequisites: installed python, gpu, I've used A100, it took around 10 hours)
+(prerequisites: installed python, GPU - I used an A100, it took around 10 hours)
 
 1. **Lets first sample images**
 
@@ -14,7 +14,7 @@
     cd TaylorSeer-DiT-Experiments
     python3 -m venv sampling_venv
     source sampling_venv/bin/activate
-    pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126 -y
+    pip3 install torch torchvision --index-url https://download.pytorch.org/whl/cu126
     pip3 install flash-attention accelerate diffusers timm
     ### if you'll run notebooks
     pip3 install ipykernel

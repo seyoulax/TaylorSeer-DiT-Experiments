@@ -3,3 +3,9 @@ evaluation_data/
 **/__pycache__/
 **/.ipynb_checkpoints/
 .DS_Store
+pretrained_models/
+*_venv/
+sampling_venv/
+evaluation_venv/
+*.pt
+sample.png
